@@ -4,7 +4,10 @@ Una isla para Windows con reloj (hora, temporizador, alarmas y cronómetro), mod
 
 ## Descargar
 
-Ve a **[Releases](../../releases/latest)** y baja `Dynamic.Taskfriend_1.0.0_x64-setup.exe`.
+**[⬇ Descargar Dynamic.Taskfriend_1.0.0_x64-setup.exe](https://github.com/arredev-raw/dynamic-taskfriend-descargas/raw/main/Dynamic.Taskfriend_1.0.0_x64-setup.exe)** (3,5 MB)
+
+Versión del 14 de diciembre de 2026, probada instalándola y ejecutándola en Windows real.
+SHA-256: `652954fa38576e5dc2e5f27d48861401330129a3cb6c79059fd9f3328ae733c7`
 
 ## Instalar
 
